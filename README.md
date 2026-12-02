@@ -33,7 +33,7 @@ Sources :
 - M: Modern Compiler Implementation in [C](https://dl.acm.org/doi/10.5555/550932)/[Java](https://dl.acm.org/doi/10.5555/599718)/[ML](https://dl.acm.org/doi/10.5555/993972)
 - O: [Optimizing Compilers for Modern Architectures: A Dependence-Based Approach](https://dl.acm.org/doi/10.5555/502981) 
 - S: [Compiler transformations for high-performance computing](https://dl.acm.org/doi/10.1145/197405.197406) - a 1994 survey paper
-- R: found by the repository author
+- R: Found by [Federico Bruzzone](https://federicobruzzone.github.io/) via scraping and filtering the Web (more details in the future 😉)
 
 Type:
 - C: Conference
@@ -41,6 +41,7 @@ Type:
 - W: Workshop
 - B: Book or book chapter
 - T: Thesis or technical report
+- P: Preprint
 
 Authors: surnames of all the authors
 
@@ -410,6 +411,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [A hierarchical approach to instruction-level parallelization](https://doi.org/10.1007/bf02577783) | Novack, Nicolau | Springer | JPP | J | 1995 | R | `Novack95` |
 | [Beyond unimodular transformations](https://doi.org/10.1007/bf01206273) | Ramanujam | Springer | JSC | J | 1995 | R | `Ramanujam95` |
 | [Software pipelining](https://doi.org/10.1145/212094.212131) | Allan, Jones, Lee, Allan | ACM | CSUR | J | 1995 | R | `Allan95` |
+| [A simple graph-based intermediate representation](https://doi.org/10.1145/202530.202534) | Click, Paleczny | ACM | IR Workshop | W | 1995 | R | `Click95c` |
 | [Points-to analysis in linear time](https://doi.org/10.1145/237721.237727) | Steensgaard | ACM | POPL | C | 1996 | D | `Steensgaard96` |
 | Aggressive loop unrolling in a retargetable, optimizing compiler | Davidson, Jinturkar | Springer | CC | C | 1996 | E, R | `Davidson96` |
 | [Iterated register coalescing](https://doi.org/10.1145/229542.229546) | George, Appel | ACM | TOPLAS | J | 1996 | E, M, R | `George96` |
@@ -513,6 +515,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Simple Generation of Static Single-Assignment Form](https://doi.org/10.1007/3-540-46423-9_8) | Aycock, Horspool | Springer | CC | C | 2000 | R | `Aycock00` |
 | [The store-load address table and speculative register promotion](https://doi.org/10.1145/360128.360152) | Postiff, Greene, Mudge | ACM | MICRO | C | 2000 | R | `Postiff00` |
 | [Efficient and safe-for-space closure conversion](https://doi.org/10.1145/345099.345125) | Shao, Appel | ACM | TOPLAS | J | 2000 | R | `Shao00` |
+| [Data prefetch mechanisms](https://doi.org/10.1145/358923.358939) | VanderWiel, Lilja | ACM | CSUR | J | 2000 | R | `VanderWiel00` |
 | [Monotonic evolution: an alternative to induction variable substitution for dependence analysis](https://doi.org/10.1145/377792.377809) | Wu, Cohen, Hoeflinger, Padua | ACM | ICS | C | 2001 | D | `Wu01` |
 | [Blocking and array contraction across arbitrarily nested loops using affine partitioning](https://doi.org/10.1145/568014.379586) | Lim, Liao, Lam | ACM | PPoPP | C | 2001 | D, R | `Lim01` |
 | [Ultra-fast Aliasing Analysis using CLA: A Million Lines of C Code in a Second](https://doi.org/10.1145/381694.378855) | Heintze, Tardieu | ACM | PLDI | C | 2001 | D | `Heintze01` |
@@ -536,6 +539,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Loop peeling based on quasi-invariance/induction variables](https://doi.org/10.1007/bf03160270) | Song, Glück, Futamura | EDP Sciences | Wuhan University Journal of Natural Sciences | J | 2001 | R | `Song01` |
 | The static single information form | Ananian | MIT | Master Thesis | T | 2001 | R | `Ananian01` |
 | [Loop optimization for a class of memory-constrained computations](https://doi.org/10.1145/377792.377814) | Cociorva, Wilkins, Lam, Baumgartner, Ramanujam, Sadayappan | ACM | ICS | C | 2001 | R | `Cociorva01` |
+| The Java HotSpot Server Compiler | Paleczny, Vick, Click | USENIX | JVM | C | 2001 | R | `Paleczny01` |
 | [Symbolic pointer analysis](https://doi.org/10.1109/iccad.2002.1167527) | Zhu | IEEE | ICCAD | C | 2002 | D | `Zhu02` |
 | [Automatic Intra-Register Vectorization for the Intel® Architecture](https://doi.org/10.1023/a:1014230429447) | Bik, Girkar, Grey, Tian | Springer | JPP | J | 2002 | R | `Bik02` |
 | [Tiling and Memory Reuse for Sequences of Nested Loops](https://doi.org/10.1007/3-540-45706-2_34) | Bouchebaba, Coelho | Springer | Euro-Par | C | 2002 | R | `Bouchebaba02` |
@@ -578,6 +582,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [The design, implementation, and evaluation of a compiler algorithm for CPU energy reduction](https://doi.org/10.1145/781131.781137) | Hsu, Kremer | ACM | PLDI | C | 2003 | R | `Hsu03` |
 | [Guided region prefetching: a cooperative hardware/software approach](https://doi.org/10.1145/859618.859663) | Wang, Burger, McKinley, Reinhardt, Weems | ACM | ISCA | C | 2003 | R | `Wang03` |
 | [Compile-time dynamic voltage scaling settings: opportunities and limits](https://doi.org/10.1145/781131.781138) | Xie, Martonosi, Malik | ACM | PLDI | C | 2003 | R | `Xie03` |
+| [Survey of code-size reduction methods](https://doi.org/10.1145/937503.937504) | Beszédes, Ferenc, Gyimóthy, Dolenc, Karsisto | ACM | CSUR | J | 2003 | R | `Beszedes03` |
 | [Cloning-based context-sensitive pointer alias analysis using binary decision diagrams](https://doi.org/10.1145/996841.996859) | Whaley, Lam | ACM | PLDI | C | 2004 | D | `Whaley04` |
 | [Symbolic pointer analysis Revisited](https://doi.org/10.1145/996893.996860) | Zhu, Calman | ACM | PLDI | C | 2004 | D | `Zhu04` |
 | [A generalized algorithm for graph-coloring register allocation](https://doi.org/10.1145/996893.996875) | Smith, Ramsey, Holloway | ACM | PLDI | C | 2004 | E, R | `Smith04` |
@@ -624,6 +629,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Scalarization Using Loop Alignment and Loop Skewing](https://doi.org/10.1023/b:supe.0000049323.47732.02) | Zhao, Kennedy | Springer | JSC | J | 2005 | R | `Zhao05c` |
 | [Generating cache hints for improved program efficiency](https://doi.org/10.1016/j.sysarc.2004.09.004) | Beyls, D'Hollander | Elsevier | Journal of Systems Architecture | J | 2005 | R | `Beyls05` |
 | [Differential register allocation](https://doi.org/10.1145/1064978.1065031) | Zhuang, Pande | ACM | PLDI | C | 2005 | R | `Zhuang05` |
+| [A survey of strategies in rule-based program transformation systems](https://doi.org/10.1016/j.jsc.2004.12.011) | Visser | Elsevier | J. Symb. Comput. | J | 2005 | R | `Visser05` |
 | [Optimal register allocation for SSA-form programs in polynomial time](https://doi.org/10.1016/j.ipl.2006.01.008) | Hack, Goos | Elsevier | IPL | J | 2006 | E | `Hack06` |
 | [Automatic generation of peephole superoptimizers](https://doi.org/10.1145/1168857.1168906) | Bansal, Aiken | ACM | ASPLOS | C | 2006 | R | `Bansal06` |
 | [Enhanced Bitwidth-Aware Register Allocation](https://doi.org/10.1007/11688839_21) | Barik, Sarkar | Springer | CC | C | 2006 | R | `Barik06` |
@@ -705,6 +711,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [A compiler-directed data prefetching scheme for chip multiprocessors](https://doi.org/10.1145/1594835.1504208) | Son, Kandemir, Karakoy, Chakrabarti | ACM | PPoPP | C | 2009 | R | `Son09` |
 | [Scheduling Tasks to Maximize Usage of Aggregate Variables in Place](https://doi.org/10.1007/978-3-642-00722-4_15) | Abu-Mahmeed, McCosh, Budimlić, Kennedy, Ravindran, Hogan, Austin, Rogers, Kornerup | Springer | CC | C | 2009 | R | `AbuMahmeed09` |
 | [A SIMD optimization framework for retargetable compilers](https://doi.org/10.1145/1509864.1509866) | Hohenauer, Engel, Leupers, Ascheid, Meyr | ACM | TACO | J | 2009 | R | `Hohenauer09` |
+| [Taxonomy of Data Prefetching for Multicore Processors](https://doi.org/10.1007/s11390-009-9233-4) | Byna, Chen, Sun | Springer | JCST | J | 2009 | R | `Byna09` |
 | [Parameterized tiling revisited](https://doi.org/10.1145/1772954.1772983) | Baskaran, Hartono, Tavarageri, Henretty, Ramanujam, Sadayappan | ACM | CGO | C | 2010 | R | `Baskaran10` |
 | [Computing the correct Increment of Induction Pointers with application to loop unrolling](https://doi.org/10.1016/j.sysarc.2010.09.006) | Asher, Haj-Yihia | Elsevier | Journal of Systems Architecture | J | 2010 | R | `Asher10` |
 | [The Polyhedral Model Is More Widely Applicable Than You Think](https://doi.org/10.1007/978-3-642-11970-5_16) | Benabderrahmane, Pouchet, Cohen, Bastoul | Springer | CC | C | 2010 | R | `Benabderrahmane10` |
@@ -748,6 +755,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Code optimizations using formally verified properties](https://doi.org/10.1145/2509136.2509513) | Shi, Blackham, Heiser | ACM | OOPSLA | C | 2013 | R | `Shi13` |
 | [Preallocation instruction scheduling with register pressure minimization using a combinatorial optimization approach](https://doi.org/10.1145/2512432) | Shobaki, Shawabkeh, Rmaileh | ACM | TACO | J | 2013 | R | `Shobaki13` |
 | [Sub-polyhedral scheduling using (unit-)two-variable-per-inequality polyhedra](https://doi.org/10.1145/2429069.2429127) | Upadrasta, Cohen | ACM | POPL | C | 2013 | R | `Upadrasta13` |
+| [Intermediate representations in imperative compilers: A survey](https://doi.org/10.1145/2480741.2480743) | Stanier, Watson | ACM | CSUR | J | 2013 | R | `Stanier13` |
 | [Tiling and optimizing time-iterated computations on periodic domains](https://doi.org/10.1145/2628071.2628106) | Bondhugula, Bandishti, Cohen, Potron, Vasilache | ACM | PACT | C | 2014 | R | `Bondhugula14` |
 | [Register Loading via Linear Programming](https://doi.org/10.1007/s00453-014-9888-2) | Calinescu, Li | Springer | Algorithmica | J | 2014 | R | `Calinescu14` |
 | [Exploiting function similarity for code size reduction](https://doi.org/10.1145/2597809.2597811) | Edler von Koch, Franke, Bhandarkar, Dasgupta | ACM | LCTES | C | 2014 | R | `EdlervonKoch14` |
@@ -792,6 +800,8 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Exploiting mixed SIMD parallelism by reducing data reorganization overhead](https://doi.org/10.1145/2854038.2854054) | Zhou, Xue | ACM | CGO | C | 2016 | R | `Zhou16b` |
 | [Opening polyhedral compiler's black box](https://doi.org/10.1145/2854038.2854048) | Bagnères, Zinenko, Huot, Bastoul | ACM | CGO | C | 2016 | R | `Bagneres16` |
 | [Multiversioned decoupled access-execute: the key to energy-efficient compilation of general-purpose programs](https://doi.org/10.1145/2892208.2892209) | Koukos, Ekemark, Zacharopoulos, Spiliopoulos, Kaxiras, Jimborean | ACM | CC | C | 2016 | R | `Koukos16` |
+| [Instruction Selection: Principles, Methods, and Applications](https://doi.org/10.1007/978-3-319-34019-7) | Hjort Blindell | Springer | Book | B | 2016 | R | `HjortBlindell16` |
+| [A Survey of Recent Prefetching Techniques for Processor Caches](https://doi.org/10.1145/2907071) | Mittal | ACM | CSUR | J | 2016 | R | `Mittal16` |
 | [Software prefetching for indirect memory accesses](https://doi.org/10.1109/cgo.2017.7863749) | Ainsworth, Jones | IEEE | CGO | C | 2017 | R | `Ainsworth17` |
 | [Analytical modeling of cache behavior for affine programs](https://doi.org/10.1145/3158120) | Bao, Krishnamoorthy, Pouchet, Sadayappan | ACM | PACMPL (POPL) | J | 2017 | R | `Bao17` |
 | [Complete and Practical Universal Instruction Selection](https://doi.org/10.1145/3126528) | Blindell, Carlsson, Lozano, Schulte | ACM | TECS | J | 2017 | R | `Blindell17` |
@@ -835,6 +845,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Portable Cost Modeling for Auto-Vectorizers](https://doi.org/10.1109/mascots.2019.00046) | Pohl, Cosenza, Juurlink | IEEE | MASCOTS | C | 2019 | R | `Pohl19` |
 | [Survey on Combinatorial Register Allocation and Instruction Scheduling](https://doi.org/10.1145/3200920) | Lozano, Schulte | ACM | CSUR | J | 2019 | R | `Lozano19b` |
 | [Tiling Optimizations for Stencil Computations Using Rewrite Rules in L ift](https://doi.org/10.1145/3368858) | Stoltzfus, Hagedorn, Steuwer, Gorlatch, Dubach | ACM | TACO | J | 2019 | R | `Stoltzfus19` |
+| [BOLT: A Practical Binary Optimizer for Data Centers and Beyond](https://doi.org/10.1109/cgo.2019.8661201) | Panchenko, Auler, Nell, Ottoni | IEEE | CGO | C | 2019 | R | `Panchenko19` |
 | [Effective Loop Fusion in Polyhedral Compilation Using Fusion Conflict Graphs](https://doi.org/10.1145/3416510) | Acharya, Bondhugula, Cohen | ACM | TACO | J | 2020 | R | `Acharya20` |
 | [Automatic Generation of Multi-Objective Polyhedral Compiler Transformations](https://doi.org/10.1145/3410463.3414635) | Chelini, Gysi, Grosser, Kong, Corporaal | ACM | PACT | C | 2020 | R | `Chelini20` |
 | [Dataflow-based pruning for speeding up superoptimization](https://doi.org/10.1145/3428245) | Mukherjee, Kant, Liu, Regehr | ACM | PACMPL (OOPSLA) | J | 2020 | R | `Mukherjee20` |
@@ -851,6 +862,8 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [HyFM: function merging for free](https://doi.org/10.1145/3461648.3463852) | Rocha, Petoumenos, Wang, Cole, Hazelwood, Leather | ACM | LCTES | C | 2021 | R | `Rocha21` |
 | [Simplifying dependent reductions in the polyhedral model](https://doi.org/10.1145/3434301) | Yang, Atkinson, Carbin | ACM | PACMPL (POPL) | J | 2021 | R | `Yang21` |
 | [egg: Fast and extensible equality saturation](https://doi.org/10.1145/3434304) | Willsey, Nandi, Wang, Flatt, Tatlock, Panchekha | ACM | PACMPL (POPL) | J | 2021 | R | `Willsey21` |
+| [MLIR: Scaling Compiler Infrastructure for Domain Specific Computation](https://doi.org/10.1109/cgo51591.2021.9370308) | Lattner, Amini, Bondhugula, Cohen, Davis, Pienaar, Riddle, Shpeisman, Vasilache, Zinenko | IEEE | CGO | C | 2021 | R | `Lattner21` |
+| [MLGO: a Machine Learning Guided Compiler Optimizations Framework](https://doi.org/10.48550/arxiv.2101.04808) | Trofin, Qian, Brevdo, Lin, Choromanski, Li | - | arXiv | P | 2021 | R | `Trofin21` |
 | [Mutual Inlining: An Inlining Algorithm to Reduce the Executable Size](https://doi.org/10.5121/csit.2022.120601) | Ben-Asher, Faour, Shinaar | AIRCC | Embedded Systems and Applications | C | 2022 | R | `BenAsher22` |
 | [All you need is superword-level parallelism: systematic control-flow vectorization with SLP](https://doi.org/10.1145/3519939.3523701) | Chen, Mendis, Amarasinghe | ACM | PLDI | C | 2022 | R | `Chen22` |
 | [An SLP Vectorization Method Based on Equivalent Extended Transformation](https://doi.org/10.1155/2022/1832522) | Feng, He, Tao, Ma | Wiley | Wireless Communications and Mobile Computing | J | 2022 | R | `Feng22` |
@@ -862,6 +875,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Loop Rolling for Code Size Reduction](https://doi.org/10.1109/cgo53902.2022.9741256) | Rocha, Petoumenos, Franke, Bhatotia, O’Boyle | IEEE | CGO | C | 2022 | R | `Rocha22` |
 | [F3M: Fast Focused Function Merging](https://doi.org/10.1109/cgo53902.2022.9741269) | Stirling, Rodrigo C. O., Hazelwood, Leather, O’Boyle, Petoumenos | IEEE | CGO | C | 2022 | R | `Stirling22` |
 | [UniRec: a unimodular-like framework for nested recursions and loops](https://doi.org/10.1145/3563333) | Sundararajah, Saumya, Kulkarni | ACM | PACMPL (OOPSLA) | J | 2022 | R | `Sundararajah22` |
+| [SSA-based Compiler Design](https://doi.org/10.1007/978-3-030-80515-9) | Rastello, Bouchez Tichadou | Springer | Book | B | 2022 | R | `Rastello22` |
 | [Bridging Control-Centric and Data-Centric Optimization](https://doi.org/10.1145/3579990.3580018) | Ben-Nun, Ates, Calotoiu, Hoefler | ACM | CGO | C | 2023 | R | `BenNun23` |
 | [Register Allocation for Compressed ISAs in LLVM](https://doi.org/10.1145/3578360.3580261) | Fried, Stemmer-Grabow, Wachter | ACM | CC | C | 2023 | R | `Fried23` |
 | [Lazy Evaluation for the Lazy: Automatically Transforming Call-by-Value into Call-by-Need](https://doi.org/10.1145/3578360.3580270) | Campos Ferreira Guimarães, Quintão Pereira | ACM | CC | C | 2023 | R | `CamposFerreiraGuimaraes23` |
@@ -873,6 +887,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Modeling the Interplay between Loop Tiling and Fusion in Optimizing Compilers Using Affine Relations](https://doi.org/10.1145/3635305) | Zhao, Xu, Di, Nie, Hu, Yi, Yang, Geng, Zhang, Li, Gan, Jin | ACM | TOCS | J | 2023 | R | `Zhao23` |
 | [The algorithm and implementation of an extension to LLVM for solving the blocking between instruction sink and division-modulo combine](https://doi.org/10.1080/09540091.2023.2273219) | Zhuang, Lin, Huang | T&F | Connection Science | J | 2023 | R | `Zhuang23` |
 | [Parsimony: Enabling SIMD/Vector Programming in Standard Compiler Flows](https://doi.org/10.1145/3579990.3580019) | Kandiah, Lustig, Villa, Nellans, Hardavellas | ACM | CGO | C | 2023 | R | `Kandiah23` |
+| [Propeller: A Profile Guided, Relinking Optimizer for Warehouse-Scale Applications](https://doi.org/10.1145/3575693.3575727) | Shen, Pszeniczny, Lavaee, Kumar, Tallam, Li | ACM | ASPLOS | C | 2023 | R | `Shen23` |
 | [Lazy Sparse Conditional Constant Propagation in the Sea of Nodes](https://doi.org/10.1145/3679007.3685059) | Aigner, Barany, Mössenböck | ACM | MPLR | C | 2024 | R | `Aigner24` |
 | [A Framework for Fine-Grained Program Versioning](https://doi.org/10.1109/micro61859.2024.00024) | Chen, Amarasinghe | IEEE | MICRO | C | 2024 | R | `Chen24` |
 | [PolyTOPS: Reconfigurable and Flexible Polyhedral Scheduler](https://doi.org/10.1109/cgo57630.2024.10444791) | Consolaro, Zhang, Razanajato, Lossing, Tchoulak, Susungi, Araujo Alves, Zhang, Barthou, Ancourt, Bastoul | IEEE | CGO | C | 2024 | R | `Consolaro24` |
