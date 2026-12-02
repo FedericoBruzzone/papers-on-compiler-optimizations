@@ -2,8 +2,8 @@
 
 > [!NOTE]
 > This repository is updated periodically.
-> The papers up to 1994 should be almost complete. The following years are being added incrementally.
 > **Contributions are welcome!**
+<!-- The papers up to 1994 should be almost complete. The following years are being added incrementally. -->
 
 This repository curates a _chronologically_ sorted list of influential papers on compiler optimization, starting from the seminal works of 1952. It's an essential resource for students, researchers, and engineers seeking to understand the foundational and critical advancements in compiler design, analysis, and optimization techniques.
 
