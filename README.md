@@ -552,7 +552,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Increasing and detecting memory address congruence](https://doi.org/10.1109/pact.2002.1105970) | Larsen, Witchel, Amarasinghe | IEEE | PACT | C | 2002 | R | `Larsen02` |
 | [Composing dataflow analyses and transformations](https://doi.org/10.1145/503272.503298) | Lerner, Grove, Chambers | ACM | POPL | C | 2002 | R | `Lerner02` |
 | [Linear Scan Register Allocation in the Context of SSA Form and Register Constraints](https://doi.org/10.1007/3-540-45937-5_17) | Mössenböck, Pfeiffer | Springer | CC | C | 2002 | R | `Mossenbock02` |
-| [On loops, dominators, and dominance frontiers](https://doi.org/10.1145/570886.570887) | Ramalingam | ACM | TOPLAS | J | 2002 | - | `Ramalingam02` |
+| [On loops, dominators, and dominance frontiers](https://doi.org/10.1145/570886.570887) | Ramalingam | ACM | TOPLAS | J | 2002 | F | `Ramalingam02` |
 | [Handling irreducible loops: optimized node splitting versus DJ-graphs](https://doi.org/10.1145/567097.567098) | Unger, Mueller | ACM | TOPLAS | J | 2002 | R | `Unger02` |
 | [Achieving Scalable Locality with Time Skewing](https://doi.org/10.1023/a:1015460304860) | Wonnacott | Springer | JPP | J | 2002 | R | `Wonnacott02` |
 | [Adaptive Optimizing Compilers for the 21st Century](https://doi.org/10.1023/a:1015729001611) | Cooper, Subramanian, Torczon | Springer | JSC | J | 2002 | R | `Cooper02` |
