@@ -111,7 +111,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [High-level data flow analysis](https://doi.org/10.1145/359842.359849) | Rosen | ACM | CACM | J | 1977 | A | `Rosen77` |
 | [Abstract interpretation](https://doi.org/10.1145/512950.512973) | Cousot, Cousot | ACM | POPL | C | 1977 | D | `Cousot77` |
 | [An algorithm for reduction of operator strength](https://doi.org/10.1145/359863.359888) | Cocke, Kennedy | ACM | CACM | J | 1977 | E | `Cocke77` |
-| A transformation system for developing recursive programs | Burstall, Darlington | ACM | JACM | J | 1977 | S | `Burstall77` |
+| [A transformation system for developing recursive programs](https://dl.acm.org/doi/10.1145/321992.321996) | Burstall, Darlington | ACM | JACM | J | 1977 | S | `Burstall77` |
 | [Arithmetic shifting considered harmful](https://doi.org/10.1145/956641.956647) | Steele | ACM | SIGPLAN Notices | J | 1977 | S | `Steele77` |
 | [Monotone data flow analysis frameworks](https://doi.org/10.1007/BF00290339) | Kam, Ullman | Springer | Acta Inf. | J | 1977 | A, D, E, O | `Kam77` |
 | Program Improvement by Source-to-Source Transformation | Loveman | ACM | CACM | J | 1977 | D, O | `Loveman77` |
