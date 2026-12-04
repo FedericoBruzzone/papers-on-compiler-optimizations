@@ -34,6 +34,7 @@ Sources :
 - O: [Optimizing Compilers for Modern Architectures: A Dependence-Based Approach](https://dl.acm.org/doi/10.5555/502981) 
 - S: [Compiler transformations for high-performance computing](https://dl.acm.org/doi/10.1145/197405.197406) - a 1994 survey paper
 - R: Found by [Federico Bruzzone](https://federicobruzzone.github.io/) via scraping and filtering the Web (more details in the future 😉)
+- F: Found by _contributions_.
 
 Type:
 - C: Conference
