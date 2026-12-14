@@ -563,6 +563,7 @@ BibTeX: the key of the entry in [papers.bib](./papers.bib)
 | [Design and evaluation of compiler algorithms for pre-execution](https://doi.org/10.1145/605432.605415) | Kim, Yeung | ACM | ASPLOS | C | 2002 | R | `Kim02b` |
 | [Register Allocation by Optimal Graph Coloring](https://doi.org/10.1007/3-540-36579-6_3) | Andersson | Springer | CC | C | 2003 | R | `Andersson03` |
 | [Code Compaction of Matching Single-Entry Multiple-Exit Regions](https://doi.org/10.1007/3-540-44898-5_23) | Chen, Li, Gupta | Springer | SAS | C | 2003 | R | `Chen03` |
+| [Reasoning About Program Transformations: Imperative Programming and Flow of Data](https://doi.org/10.1007/b97654) | Collard | Springer | Book | B | 2003 | F | `Collard03` |
 | [Code optimization for code compression](https://doi.org/10.1109/cgo.2003.1191555) | Drinic, Kirovski, Vo | IEEE | CGO | C | 2003 | R | `Drinic03` |
 | [An efficient code generation technique for tiled iteration spaces](https://doi.org/10.1109/tpds.2003.1239870) | Goumas, Athanasaki, Koziris | IEEE | TPDS | J | 2003 | R | `Goumas03` |
 | [Minimum register instruction sequencing to reduce register spills in out-of-order issue superscalar architectures](https://doi.org/10.1109/tc.2003.1159750) | Govindarajan, Yang, Amaral, Zhang, Gao | IEEE | TCO | J | 2003 | R | `Govindarajan03` |
